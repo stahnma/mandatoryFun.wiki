@@ -1,0 +1,11 @@
+Welcome to the mandatoryFun wiki!
+
+
+Project/feature idea scratchpad. 
+
+- Slack image uploader for channels like #ai-junk
+- Questions to get to know other employees 
+- Pucky cards for 1:1 for managers
+- Tumble link aggregator
+- Quote saving, quote to fortune pipeline
+- Finish external commands
