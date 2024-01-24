@@ -9,3 +9,6 @@ Project/feature idea scratchpad.
 - Tumble link aggregator
 - Quote saving, quote to fortune pipeline
 - Finish external commands
+
+- evaluate newer hubot
+- work on ACL system for bot controls
