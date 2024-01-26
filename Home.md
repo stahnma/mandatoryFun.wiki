@@ -9,6 +9,7 @@ Project/feature idea scratchpad.
 - Tumble link aggregator
 - Quote saving, quote to fortune pipeline
 - Finish external commands
+- Mandatory Funk, which is a party mode or plays funk music
 
 - evaluate newer hubot
 - work on ACL system for bot controls
